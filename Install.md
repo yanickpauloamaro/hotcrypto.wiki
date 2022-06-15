@@ -14,7 +14,7 @@ This commands deploys a testbed of 4 nodes but no clients, so the nodes run crea
 
 
 ### Install the dependencies to run benchmarks
-This project is written in Rust, but all benchmarking scripts are written in Python and run with [Fabric](http://www.fabfile.org/). You can install the python dependencies using the `requirements.txt` file from the [hotstuff/benchmark](https://github.com/yanickpauloamaro/hotcrypto/tree/main/benchmark) folder:
+This project is written in Rust, but all benchmarking scripts are written in Python and run with [Fabric](http://www.fabfile.org/). You can install the python dependencies using the `requirements.txt` file from the [hotcrypto/benchmark](https://github.com/yanickpauloamaro/hotcrypto/tree/main/benchmark) folder:
 ```
 $ cd hotcrypto/benchmark
 $ pip install -r requirements.txt
