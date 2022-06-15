@@ -2,9 +2,9 @@ This repo provides a minimal smart-contract implementation based on [HotStuff](h
 
 This wiki documents the codebase, explains its architecture and provides a step-by-step tutorial on how to benchmark it. It also explains how to parametrize and run benchmarks, and how to read and interpret the results.
 
-[Codebase](https://github.com/yanickpauloamaro/hotcrypto/wiki/Codebase)
-Benchmarks
-[Install](https://github.com/yanickpauloamaro/hotcrypto/wiki/Install)
-[Local Benchmarks](https://github.com/yanickpauloamaro/hotcrypto/wiki/Local-Benchmarks)
-[AWS Benchmarks](https://github.com/yanickpauloamaro/hotcrypto/wiki/AWS-Benchmarks)
-[Interpreting the Results](https://github.com/yanickpauloamaro/hotcrypto/wiki/Interpreting-the-Results)
+* [Codebase](https://github.com/yanickpauloamaro/hotcrypto/wiki/Codebase)
+* Benchmarks
+* * [Install](https://github.com/yanickpauloamaro/hotcrypto/wiki/Install)
+* * [Local Benchmarks](https://github.com/yanickpauloamaro/hotcrypto/wiki/Local-Benchmarks)
+* * [AWS Benchmarks](https://github.com/yanickpauloamaro/hotcrypto/wiki/AWS-Benchmarks)
+* * [Interpreting the Results](https://github.com/yanickpauloamaro/hotcrypto/wiki/Interpreting-the-Results)
