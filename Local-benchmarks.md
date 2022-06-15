@@ -2,7 +2,7 @@ When running benchmarks, the codebase is automatically compiled with the feature
 
 ### Parametrize the benchmark
 
-After cloning the repo and [[installing all dependencies](https://github.com/yanickpauloamaro/hotcrypto/wiki/Install)](https://github.com/yanickpauloamaro/hotcrypto/wiki/Install), you can use [[Fabric](http://www.fabfile.org/)](http://www.fabfile.org/) to run benchmarks on your local machine.  Locate the task called `local` in the file [[fabfile.py](https://github.com/yanickpauloamaro/hotcrypto/blob/main/benchmark/fabfile.py)](https://github.com/yanickpauloamaro/hotcrypto/blob/main/benchmark/fabfile.py):
+After cloning the repo and [installing all dependencies](https://github.com/yanickpauloamaro/hotcrypto/wiki/Install), you can use [Fabric](http://www.fabfile.org/) to run benchmarks on your local machine.  Locate the task called `local` in the file [fabfile.py](https://github.com/yanickpauloamaro/hotcrypto/blob/main/benchmark/fabfile.py):
 
 ```python
 @task
@@ -118,4 +118,4 @@ This command first recompiles your code in `release` mode (and with the `benchma
 
 **DiemVM**: The results use the same format but only include the performance of the Diem VM execution with 'DiemVM TPS' and 'DiemVM latency'.
 
-The [[next section](https://github.com/yanickpauloamaro/hotcrypto/wiki/AWS-Benchmarks)](https://github.com/yanickpauloamaro/hotcrypto/wiki/AWS-Benchmarks) provides a step-by-step tutorial to run benchmarks on [[Amazon Web Services (AWS)](https://aws.amazon.com/)](https://aws.amazon.com).
+The [next section](https://github.com/yanickpauloamaro/hotcrypto/wiki/AWS-Benchmarks) provides a step-by-step tutorial to run benchmarks on [Amazon Web Services (AWS)](https://aws.amazon.com/).
