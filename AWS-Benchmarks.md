@@ -203,3 +203,4 @@ plot_params = {
     'max_latency': [2_000, 5_000]
 }
 ```
+NB: The `cores` parameter filters the results by the type of instances which was used for the benchmark. It is useful to see if parallelism is a bottleneck in the system.
