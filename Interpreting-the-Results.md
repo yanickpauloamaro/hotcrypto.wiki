@@ -120,5 +120,7 @@ The python scripts also provide facilities to run benchmarks with a number of de
 
 <p align="center">
   <img width=400 src="https://github.com/yanickpauloamaro/hotcrypto/blob/main/benchmark/data/2-chain/plots/faults-latency.png">
+</p>
+<p align="center">
   <img width=400 src="https://github.com/yanickpauloamaro/hotcrypto/blob/main/benchmark/data/2-chain/plots/faults-robustness.png">
 </p>
