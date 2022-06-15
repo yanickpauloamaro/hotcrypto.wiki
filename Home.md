@@ -2,7 +2,7 @@ This repo provides a minimal smart-contract implementation based on [HotStuff](h
 
 This wiki documents provides a step-by-step tutorial on how to benchmark it. It also explains how to parametrize and run benchmarks, and how to read and interpret the results.
 
-For an explanation of the architecture, please refer to the [project report](https://github.com/yanickpauloamaro/hotcrypto/blob/main/Towards_efficient_and_safe_blockchain.pdf)
+For a description of the architecture, please refer to the [project report](https://github.com/yanickpauloamaro/hotcrypto/blob/main/Towards_efficient_and_safe_blockchain.pdf).
 
 * Benchmarks
   * [Install](https://github.com/yanickpauloamaro/hotcrypto/wiki/Install)
